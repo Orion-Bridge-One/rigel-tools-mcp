@@ -1,0 +1,19 @@
+{
+  "name": "rigel-tools-mcp",
+  "version": "0.1.0",
+  "description": "MCP server (stdio): 8 data tools backed by Apify Actors — company career-page jobs (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Personio), EU tenders (TED), SEC company financials, PDF to Markdown, image OCR, audio/video transcription, video frames, website screenshots.",
+  "type": "module",
+  "bin": {
+    "rigel-tools-mcp": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0"
+  }
+}
