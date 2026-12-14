@@ -1,5 +1,7 @@
 # rigel-tools-mcp
 
+[![Orion-Bridge-One/rigel-tools-mcp MCP server](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp)
+
 MCP server (stdio) with 8 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
 
 | Tool | What it returns | Actor | Price |
