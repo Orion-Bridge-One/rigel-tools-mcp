@@ -10,7 +10,7 @@ const TOOLS = JSON.parse(readFileSync(new URL("./tools.json", import.meta.url), 
 const MAX_CHARS = Number(process.env.RIGEL_MAX_CHARS || 60000);
 const TIMEOUT_SECS = Number(process.env.RIGEL_TIMEOUT_SECS || 280);
 
-const server = new Server({ name: "rigel-tools-mcp", version: "0.1.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "rigel-tools-mcp", version: "0.2.0" }, { capabilities: { tools: {} } });
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema })),
