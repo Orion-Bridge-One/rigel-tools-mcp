@@ -2,7 +2,7 @@
 
 [![Orion-Bridge-One/rigel-tools-mcp MCP server](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp)
 
-MCP server (stdio) with 13 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
+MCP server (stdio) with 14 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
 
 | Tool | What it returns | Actor | Price |
 |---|---|---|---|
@@ -19,6 +19,7 @@ MCP server (stdio) with 13 data tools. Each tool runs a public pay-per-result Ap
 | `apple_podcasts_data` | Apple Podcasts search, episodes, reviews and top charts | [apple-podcasts-data](https://apify.com/rigel-tools/apple-podcasts-data) | $0.0003 / episode, $0.001 / podcast, $0.0002 / review |
 | `domain_availability_rdap` | Domain availability in bulk + registrar, expiry, status, nameservers from official RDAP | [domain-availability-rdap](https://apify.com/rigel-tools/domain-availability-rdap) | $0.001 / domain |
 | `rss_feed_reader` | Items from many RSS/Atom feeds; give a website and its feed is found | [rss-feed-reader](https://apify.com/rigel-tools/rss-feed-reader) | $0.0002 / item |
+| `hacker_news_monitor` | Hacker News stories and comments that mention your keywords; only new items in watch mode | [hacker-news-monitor](https://apify.com/rigel-tools/hacker-news-monitor) | $0.0002 / item |
 
 ## Install
 

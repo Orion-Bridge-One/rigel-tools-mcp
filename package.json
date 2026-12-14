@@ -1,7 +1,7 @@
 {
   "name": "rigel-tools-mcp",
-  "version": "0.2.0",
-  "description": "MCP server (stdio): 13 data tools backed by Apify Actors — company career-page jobs, EU tenders (TED), SEC company financials, PDF to Markdown, image OCR, audio/video and podcast transcription, video frames, website screenshots, freight documents, App Store data, Apple Podcasts data, domain availability (RDAP), RSS/Atom feeds.",
+  "version": "0.3.0",
+  "description": "MCP server (stdio): 14 data tools backed by Apify Actors — company career-page jobs, EU tenders (TED), SEC company financials, PDF to Markdown, image OCR, audio/video and podcast transcription, video frames, website screenshots, freight documents, App Store data, Apple Podcasts data, domain availability (RDAP), RSS/Atom feeds, Hacker News keyword monitor.",
   "type": "module",
   "bin": {
     "rigel-tools-mcp": "src/index.js"
