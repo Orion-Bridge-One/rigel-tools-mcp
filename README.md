@@ -2,7 +2,7 @@
 
 [![Orion-Bridge-One/rigel-tools-mcp MCP server](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp)
 
-MCP server (stdio) with 8 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
+MCP server (stdio) with 13 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
 
 | Tool | What it returns | Actor | Price |
 |---|---|---|---|
@@ -14,6 +14,11 @@ MCP server (stdio) with 8 data tools. Each tool runs a public pay-per-result Api
 | `transcribe_audio_video` | Transcript, SRT/VTT subtitles from audio or video URLs | [audio-video-transcriber](https://apify.com/rigel-tools/audio-video-transcriber) | $0.006 / minute |
 | `extract_video_frames` | Frames by interval, count, scene change or timestamps + contact sheet | [video-frame-extractor](https://apify.com/rigel-tools/video-frame-extractor) | $0.002 / frame |
 | `website_screenshot` | PNG/JPEG/PDF screenshots, full page, mobile, element | [website-screenshot](https://apify.com/rigel-tools/website-screenshot) | $0.002 / screenshot |
+| `freight_document_extractor` | Fields from bills of lading, rate confirmations, invoices and PODs | [freight-document-extractor](https://apify.com/rigel-tools/freight-document-extractor) | $0.30 / document (less on paid Apify plans) |
+| `app_store_data` | App Store reviews, app details, search results and top charts (official Apple feeds) | [app-store-data](https://apify.com/rigel-tools/app-store-data) | $0.0002 / review, $0.001 / app, $0.0003 / list item |
+| `apple_podcasts_data` | Apple Podcasts search, episodes, reviews and top charts | [apple-podcasts-data](https://apify.com/rigel-tools/apple-podcasts-data) | $0.0003 / episode, $0.001 / podcast, $0.0002 / review |
+| `domain_availability_rdap` | Domain availability in bulk + registrar, expiry, status, nameservers from official RDAP | [domain-availability-rdap](https://apify.com/rigel-tools/domain-availability-rdap) | $0.001 / domain |
+| `rss_feed_reader` | Items from many RSS/Atom feeds; give a website and its feed is found | [rss-feed-reader](https://apify.com/rigel-tools/rss-feed-reader) | $0.0002 / item |
 
 ## Install
 
