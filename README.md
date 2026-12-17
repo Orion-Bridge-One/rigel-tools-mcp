@@ -1,5 +1,7 @@
 # rigel-tools-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-orion-bridge-one-rigel-tools-mcp-8b07b1f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-orion-bridge-one-rigel-tools-mcp-8b07b1f4)
+
 [![Orion-Bridge-One/rigel-tools-mcp MCP server](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Orion-Bridge-One/rigel-tools-mcp)
 
 MCP server (stdio) with 14 data tools. Each tool runs a public pay-per-result Apify Actor by [rigel-tools](https://apify.com/rigel-tools) on **your own** Apify account, so you only pay for results you get (Apify's free plan includes monthly credit).
