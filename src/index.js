@@ -7,13 +7,14 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { ListToolsRequestSchema, CallToolRequestSchema } from "@modelcontextprotocol/sdk/types.js";
 
 const TOOLS = JSON.parse(readFileSync(new URL("./tools.json", import.meta.url), "utf8"));
+const PKG = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
 const MAX_CHARS = Number(process.env.RIGEL_MAX_CHARS || 60000);
 const TIMEOUT_SECS = Number(process.env.RIGEL_TIMEOUT_SECS || 280);
 
-const server = new Server({ name: "rigel-tools-mcp", version: "0.2.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "rigel-tools-mcp", version: PKG.version }, { capabilities: { tools: {} } });
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
-  tools: TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema })),
+  tools: TOOLS.map(({ name, title, description, inputSchema, annotations }) => ({ name, title, description, inputSchema, annotations })),
 }));
 
 server.setRequestHandler(CallToolRequestSchema, async (req) => {

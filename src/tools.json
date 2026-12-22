@@ -3,7 +3,7 @@
     "name": "company_career_jobs",
     "actor": "rigel-tools/company-career-jobs",
     "title": "Company Career Page Jobs — Greenhouse, Lever, Ashby & more",
-    "description": "Get every open job straight from company career pages on Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio: title, department, location, remote/hybrid, salary range, posted date, apply link. Official public job-board APIs, no login, no proxies. Filter by title, location, remote and date. Runs the Apify Actor rigel-tools/company-career-jobs on your Apify account (pay per result; see https://apify.com/rigel-tools/company-career-jobs).",
+    "description": "Get every open job straight from company career pages on Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio: title, department, location, remote/hybrid, salary range, posted date, apply link. Official public job-board APIs, no login, no proxies. Filter by title, location, remote and date.\n\nUse it when you know which companies to check and want their current openings. It does not search job boards such as LinkedIn or Indeed, and it cannot find companies for you: pass careers-page links or platform:company names.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/company-career-jobs on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/company-career-jobs). Returns a JSON array with one object per result (one job posting); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -51,13 +51,19 @@
       "required": [
         "companies"
       ]
+    },
+    "annotations": {
+      "title": "Company Career Page Jobs — Greenhouse, Lever, Ashby & more",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "eu_tenders",
     "actor": "rigel-tools/eu-tenders-ted",
     "title": "EU Public Tenders from TED — Open Calls, Awards, CPV Filters (Official API)",
-    "description": "Search all EU public procurement notices on TED (Tenders Electronic Daily) by keyword, country, CPV code, value and deadline. Clean rows: title in English, buyer, deadline, estimated value, CPV, links. Official API, no key. Daily monitoring of only new tenders. Runs the Apify Actor rigel-tools/eu-tenders-ted on your Apify account (pay per result; see https://apify.com/rigel-tools/eu-tenders-ted).",
+    "description": "Search all EU public procurement notices on TED (Tenders Electronic Daily) by keyword, country, CPV code, value and deadline. Clean rows: title in English, buyer, deadline, estimated value, CPV, links. Official API, no key. Daily monitoring of only new tenders.\n\nUse it for public procurement in the EU: open calls, awards, buyers, deadlines. It does not cover tenders published only on national portals. Set maxItems first: a broad search can return many paid rows. With onlyNew, a repeated call returns only notices that earlier runs did not return.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/eu-tenders-ted on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/eu-tenders-ted). Returns a JSON array with one object per result (one tender notice); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -128,13 +134,19 @@
         }
       },
       "required": []
+    },
+    "annotations": {
+      "title": "EU Public Tenders from TED — Open Calls, Awards, CPV Filters (Official API)",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "sec_company_financials",
     "actor": "rigel-tools/sec-company-financials",
     "title": "SEC Company Financials — Revenue, Profit, Balance Sheet, Cash Flow (XBRL)",
-    "description": "Get clean financial statements of any US-listed company from SEC EDGAR XBRL: revenue, gross and operating profit, net income, EPS, cash flow, capex, assets, liabilities, equity, cash, debt. One row per company and fiscal year or quarter. Official API, no key. Runs the Apify Actor rigel-tools/sec-company-financials on your Apify account (pay per result; see https://apify.com/rigel-tools/sec-company-financials).",
+    "description": "Get clean financial statements of any US-listed company from SEC EDGAR XBRL: revenue, gross and operating profit, net income, EPS, cash flow, capex, assets, liabilities, equity, cash, debt. One row per company and fiscal year or quarter. Official API, no key.\n\nUse it for reported figures of companies that file with the US SEC. It does not give share prices, forecasts or companies that do not file with the SEC.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/sec-company-financials on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/sec-company-financials). Returns a JSON array with one object per result (one company and period); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -186,13 +198,19 @@
       "required": [
         "companies"
       ]
+    },
+    "annotations": {
+      "title": "SEC Company Financials — Revenue, Profit, Balance Sheet, Cash Flow (XBRL)",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "document_to_markdown",
     "actor": "rigel-tools/document-to-markdown",
     "title": "PDF & Document to Markdown — Tables, OCR, Clean Text for LLM & RAG",
-    "description": "Convert PDF, Word, PowerPoint, Excel and HTML files to clean Markdown: headings, lists, tables, OCR for scanned pages, running headers and page numbers removed. Ready for ChatGPT, Claude, RAG and vector databases. Runs the Apify Actor rigel-tools/document-to-markdown on your Apify account (pay per result; see https://apify.com/rigel-tools/document-to-markdown).",
+    "description": "Convert PDF, Word, PowerPoint, Excel and HTML files to clean Markdown: headings, lists, tables, OCR for scanned pages, running headers and page numbers removed. Ready for ChatGPT, Claude, RAG and vector databases.\n\nUse it for PDF, Word, PowerPoint, Excel and HTML files at public URLs. For plain photos or screenshots use image_ocr; for named fields from shipping papers use freight_document_extractor. OCR pages cost more than text pages.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/document-to-markdown on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/document-to-markdown). Returns a JSON array with one object per result (one document); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -238,13 +256,19 @@
       "required": [
         "documentUrls"
       ]
+    },
+    "annotations": {
+      "title": "PDF & Document to Markdown — Tables, OCR, Clean Text for LLM & RAG",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "image_ocr",
     "actor": "rigel-tools/image-ocr",
     "title": "Image to Text OCR — Bulk, Receipts, Screenshots, Scans (No API Key)",
-    "description": "Extract text from images in bulk: photos, receipts, screenshots, scans, multi-page TIFF. Clean text with lines and paragraphs, plus every line's box and confidence. Runs its own OCR engine, no API key, no data sent to third parties. Runs the Apify Actor rigel-tools/image-ocr on your Apify account (pay per result; see https://apify.com/rigel-tools/image-ocr).",
+    "description": "Extract text from images in bulk: photos, receipts, screenshots, scans, multi-page TIFF. Clean text with lines and paragraphs, plus every line's box and confidence. Runs its own OCR engine, no API key, no data sent to third parties.\n\nUse it for photos, receipts, screenshots and scans at public image URLs. For PDF or Office files use document_to_markdown. It returns text, not a description of what the picture shows.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/image-ocr on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/image-ocr). Returns a JSON array with one object per result (one image); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -275,13 +299,19 @@
       "required": [
         "imageUrls"
       ]
+    },
+    "annotations": {
+      "title": "Image to Text OCR — Bulk, Receipts, Screenshots, Scans (No API Key)",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "transcribe_audio_video",
     "actor": "rigel-tools/audio-video-transcriber",
     "title": "Audio & Video Transcriber — Text, SRT, VTT Subtitles (99 Languages)",
-    "description": "Transcribe audio and video files from any direct link, Dropbox or Google Drive into text, timestamps and SRT/VTT subtitles. Whisper large-v3, 99 languages, word timestamps, translation to English, long files split at pauses. Runs the Apify Actor rigel-tools/audio-video-transcriber on your Apify account (pay per result; see https://apify.com/rigel-tools/audio-video-transcriber).",
+    "description": "Transcribe audio and video files from any direct link, Dropbox or Google Drive into text, timestamps and SRT/VTT subtitles. Whisper large-v3, 99 languages, word timestamps, translation to English, long files split at pauses.\n\nUse it to get the spoken words of a recording. For pictures from a video use extract_video_frames. Links must point to the media file itself, not to a YouTube or social-media page. Cost grows with length: set maxMinutesPerFile to cap it.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/audio-video-transcriber on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/audio-video-transcriber). Returns a JSON array with one object per result (one media file); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -343,13 +373,19 @@
       "required": [
         "mediaUrls"
       ]
+    },
+    "annotations": {
+      "title": "Audio & Video Transcriber — Text, SRT, VTT Subtitles (99 Languages)",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "extract_video_frames",
     "actor": "rigel-tools/video-frame-extractor",
     "title": "Video Frame Extractor — Screenshots & Scene Changes for AI Vision",
-    "description": "Extract frames from any video link: every N seconds, N evenly spaced, at scene changes or at exact timestamps. JPG/PNG/WebP with timestamps, resize for GPT-4o, Claude and Gemini vision, optional contact sheet grid. Runs the Apify Actor rigel-tools/video-frame-extractor on your Apify account (pay per result; see https://apify.com/rigel-tools/video-frame-extractor).",
+    "description": "Extract frames from any video link: every N seconds, N evenly spaced, at scene changes or at exact timestamps. JPG/PNG/WebP with timestamps, resize for GPT-4o, Claude and Gemini vision, optional contact sheet grid.\n\nUse it to look at a video as still pictures. For the spoken words use transcribe_audio_video. Links must point to the video file itself. Set maxFramesPerVideo to cap the cost, because each frame is billed.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/video-frame-extractor on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/video-frame-extractor). Returns a JSON array with one object per result (one video); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -441,13 +477,19 @@
       "required": [
         "videoUrls"
       ]
+    },
+    "annotations": {
+      "title": "Video Frame Extractor — Screenshots & Scene Changes for AI Vision",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "website_screenshot",
     "actor": "rigel-tools/website-screenshot",
     "title": "Website Screenshot & PDF — Full Page, Mobile, Element",
-    "description": "Capture screenshots or PDFs of any list of web pages: full page or viewport, desktop, tablet or mobile, one element by CSS selector, dark mode, cookie banners hidden. PNG, JPEG or PDF with a direct link per page. Pay only for successful captures. Runs the Apify Actor rigel-tools/website-screenshot on your Apify account (pay per result; see https://apify.com/rigel-tools/website-screenshot).",
+    "description": "Capture screenshots or PDFs of any list of web pages: full page or viewport, desktop, tablet or mobile, one element by CSS selector, dark mode, cookie banners hidden. PNG, JPEG or PDF with a direct link per page. Pay only for successful captures.\n\nUse it when you need to see how a public web page looks, or to save it as PDF. It does not log in to sites and does not return the page text as data.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/website-screenshot on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/website-screenshot). Returns a JSON array with one object per result (one page); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -543,13 +585,19 @@
       "required": [
         "urls"
       ]
+    },
+    "annotations": {
+      "title": "Website Screenshot & PDF — Full Page, Mobile, Element",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "freight_document_extractor",
     "actor": "rigel-tools/freight-document-extractor",
     "title": "Freight Document Extractor — BOL, rate confirmation, invoice, POD",
-    "description": "Turn bills of lading, rate confirmations, carrier invoices and PODs (PDF or image URLs) into structured fields: parties, load and PRO numbers, dates, addresses, weights, amounts. Runs the Apify Actor rigel-tools/freight-document-extractor on your Apify account (pay per result; see https://apify.com/rigel-tools/freight-document-extractor).",
+    "description": "Turn bills of lading, rate confirmations, carrier invoices and PODs (PDF or image URLs) into structured fields: parties, load and PRO numbers, dates, addresses, weights, amounts.\n\nUse it only for freight papers: bills of lading, rate confirmations, carrier invoices, PODs. For any other document use document_to_markdown, which costs far less. Check amounts and reference numbers against the source before you act on them.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/freight-document-extractor on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/freight-document-extractor). Returns a JSON array with one object per result (one document); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -583,13 +631,19 @@
       "required": [
         "documentUrls"
       ]
+    },
+    "annotations": {
+      "title": "Freight Document Extractor — BOL, rate confirmation, invoice, POD",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "app_store_data",
     "actor": "rigel-tools/app-store-data",
     "title": "App Store Reviews, Ratings, Search & Top Charts",
-    "description": "Apple App Store data from Apple's official public endpoints: app details, ratings, reviews from many countries in one run, search results and top charts by genre. No login, no proxies, no API key. Built for AI agents, ASO and review analysis. Runs the Apify Actor rigel-tools/app-store-data on your Apify account (pay per result; see https://apify.com/rigel-tools/app-store-data).",
+    "description": "Apple App Store data from Apple's official public endpoints: app details, ratings, reviews from many countries in one run, search results and top charts by genre. No login, no proxies, no API key. Built for AI agents, ASO and review analysis.\n\nUse it for iPhone and iPad apps: details, reviews, search, top charts. It does not cover Google Play. Apple publishes at most about 500 recent reviews per app and country. Podcasts are in apple_podcasts_data.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/app-store-data on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/app-store-data). Returns a JSON array with one object per result (one app, review or list entry); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -704,13 +758,19 @@
         }
       },
       "required": []
+    },
+    "annotations": {
+      "title": "App Store Reviews, Ratings, Search & Top Charts",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "apple_podcasts_data",
     "actor": "rigel-tools/apple-podcasts-data",
     "title": "Apple Podcasts Search, Episodes, Reviews & Top Charts",
-    "description": "Apple Podcasts data from Apple's public endpoints and the shows' own RSS feeds: search, show details, full episode lists with audio links, ratings and reviews from many countries, and top podcast charts by genre. No login, no proxies. Runs the Apify Actor rigel-tools/apple-podcasts-data on your Apify account (pay per result; see https://apify.com/rigel-tools/apple-podcasts-data).",
+    "description": "Apple Podcasts data from Apple's public endpoints and the shows' own RSS feeds: search, show details, full episode lists with audio links, ratings and reviews from many countries, and top podcast charts by genre. No login, no proxies.\n\nUse it to find shows, list episodes with audio links, or read reviews and charts. To turn an episode into text, pass its audio link to transcribe_audio_video. For ordinary blogs and news feeds use rss_feed_reader.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/apple-podcasts-data on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/apple-podcasts-data). Returns a JSON array with one object per result (one show, episode, review or chart entry); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -809,13 +869,19 @@
         }
       },
       "required": []
+    },
+    "annotations": {
+      "title": "Apple Podcasts Search, Episodes, Reviews & Top Charts",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "domain_availability_rdap",
     "actor": "rigel-tools/domain-availability-rdap",
     "title": "Bulk Domain Availability Checker & RDAP Lookup",
-    "description": "Check thousands of domains, or one name across many TLDs: available or registered, registrar, created and expiry dates, days to expiry, registry status, nameservers, DNSSEC. Official RDAP (the modern WHOIS), no key. Unknown answers are free. Runs the Apify Actor rigel-tools/domain-availability-rdap on your Apify account (pay per result; see https://apify.com/rigel-tools/domain-availability-rdap).",
+    "description": "Check thousands of domains, or one name across many TLDs: available or registered, registrar, created and expiry dates, days to expiry, registry status, nameservers, DNSSEC. Official RDAP (the modern WHOIS), no key. Unknown answers are free.\n\nUse it to check whether names are registered and when they expire. \"Available\" means that the registry has no record; it is not a price quote or a reservation, and premium names can still cost more. Domains that the registry does not answer for come back as unknown and are not billed.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/domain-availability-rdap on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/domain-availability-rdap). Returns a JSON array with one object per result (one domain); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -863,13 +929,19 @@
         }
       },
       "required": []
+    },
+    "annotations": {
+      "title": "Bulk Domain Availability Checker & RDAP Lookup",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "rss_feed_reader",
     "actor": "rigel-tools/rss-feed-reader",
     "title": "RSS & Atom Feed Reader with Feed Finder",
-    "description": "Read many RSS, Atom and RDF feeds in one run, or give a website and the feed is found for you. Clean rows: title, link, date, author, categories, summary, optional full content, podcast enclosures. Keyword and date filters, de-duplication. Runs the Apify Actor rigel-tools/rss-feed-reader on your Apify account (pay per result; see https://apify.com/rigel-tools/rss-feed-reader).",
+    "description": "Read many RSS, Atom and RDF feeds in one run, or give a website and the feed is found for you. Clean rows: title, link, date, author, categories, summary, optional full content, podcast enclosures. Keyword and date filters, de-duplication.\n\nUse it to read known blogs, news sites or feeds. It does not search the web. For Hacker News use hacker_news_monitor; for podcast shows use apple_podcasts_data.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/rss-feed-reader on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/rss-feed-reader). Returns a JSON array with one object per result (one feed item); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -916,13 +988,19 @@
         }
       },
       "required": []
+    },
+    "annotations": {
+      "title": "RSS & Atom Feed Reader with Feed Finder",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   },
   {
     "name": "hacker_news_monitor",
     "actor": "rigel-tools/hacker-news-monitor",
     "title": "Hacker News Monitor: Keyword Alerts for Stories & Comments",
-    "description": "Find Hacker News stories and comments that mention keywords (brand, competitor, technology) via the official HN Search API, or read the Top/New/Best/Ask/Show/Job feeds. Rows: type, title, url, points, comments, author, time, clean text, HN link. Watch mode returns only items not seen in earlier runs. Runs the Apify Actor rigel-tools/hacker-news-monitor on your Apify account (pay per result; see https://apify.com/rigel-tools/hacker-news-monitor).",
+    "description": "Find Hacker News stories and comments that mention keywords (brand, competitor, technology) via the official HN Search API, or read the Top/New/Best/Ask/Show/Job feeds. Rows: type, title, url, points, comments, author, time, clean text, HN link. Watch mode returns only items not seen in earlier runs.\n\nUse it to find who mentions a brand, product or technology on Hacker News, or to read its front-page feeds. It does not cover other forums. With watchName, a repeated call returns only items not returned before under that name; leave watchName out for a one-off search.\n\nReads public sources and changes nothing on them. Each call starts a new paid run of the Apify Actor rigel-tools/hacker-news-monitor on your own Apify account, so repeating a call is billed again (prices: https://apify.com/rigel-tools/hacker-news-monitor). Returns a JSON array with one object per result (one story or comment); long results are cut at 60,000 characters.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -979,6 +1057,12 @@
           "description": "Stop after this many items. Default 200."
         }
       }
+    },
+    "annotations": {
+      "title": "Hacker News Monitor: Keyword Alerts for Stories & Comments",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
     }
   }
 ]
